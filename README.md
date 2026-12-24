@@ -10,7 +10,7 @@
 
 Sou fundador da **Kadosh Tech**, software house de São Bernardo do Campo (SP). Desenvolvo sistemas, sites e lojas virtuais em código, do banco de dados à interface. São mais de 50 projetos entregues, além dos nossos produtos próprios.
 
-Sou formado em Análise e Desenvolvimento de Sistemas pela São Judas e curso Inteligência Artificial na FMU.
+Sou formado em Análise e Desenvolvimento de Sistemas pela São Judas.
 
 ## Produto em destaque
 
